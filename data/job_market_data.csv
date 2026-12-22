@@ -1,0 +1,221 @@
+job_id,job_title,location,work_type,salary_min,salary_max,experience,skill
+JOB0001,Reporting Analyst,"New York, NY",Remote,82874,117654,1-3 years,Power BI
+JOB0002,Junior Data Analyst,"Baltimore, MD",Remote,79382,103064,Entry,Pandas
+JOB0003,Reporting Analyst,"New York, NY",On-site,71267,90051,1-3 years,Tableau
+JOB0004,Junior Data Analyst,Remote,Hybrid,60128,127631,3-5 years,Python
+JOB0005,Data Analyst,"Baltimore, MD",Remote,52992,87785,Entry,Excel
+JOB0006,Junior Data Analyst,"Baltimore, MD",On-site,79068,113597,3-5 years,Excel
+JOB0007,Junior Data Analyst,Remote,Hybrid,76412,98291,Entry,Python
+JOB0008,Data Analyst,Remote,On-site,54667,95691,Entry,SQL
+JOB0009,Data Analyst,Remote,On-site,68593,87097,Entry,Tableau
+JOB0010,BI Analyst,Remote,On-site,69746,130004,Entry,Excel
+JOB0011,Business Analyst,"Baltimore, MD",Hybrid,64098,106460,Entry,Python
+JOB0012,Business Analyst,Remote,On-site,82066,102132,1-3 years,SQL
+JOB0013,BI Analyst,Remote,On-site,49964,122061,1-3 years,SQL
+JOB0014,Junior Data Analyst,"New York, NY",Remote,55315,86948,3-5 years,SQL
+JOB0015,Business Analyst,Remote,Remote,48801,113227,1-3 years,Python
+JOB0016,BI Analyst,Remote,Remote,72717,109730,1-3 years,Tableau
+JOB0017,Reporting Analyst,Remote,Hybrid,70760,112671,1-3 years,Tableau
+JOB0018,Junior Data Analyst,Remote,Hybrid,84492,91196,Entry,Excel
+JOB0019,Junior Data Analyst,"Washington, DC",Remote,66692,132626,3-5 years,Power BI
+JOB0020,Data Analyst,"New York, NY",Hybrid,51023,96923,Entry,Pandas
+JOB0021,Data Analyst,"Philadelphia, PA",Remote,63035,118922,3-5 years,Pandas
+JOB0022,Data Analyst,"Washington, DC",Hybrid,48536,122355,3-5 years,Python
+JOB0023,Reporting Analyst,Remote,Hybrid,71836,102199,3-5 years,Pandas
+JOB0024,Reporting Analyst,"Philadelphia, PA",Hybrid,71967,91537,1-3 years,Python
+JOB0025,Business Analyst,Remote,Hybrid,79306,99833,Entry,Python
+JOB0026,Reporting Analyst,"Philadelphia, PA",Hybrid,58589,125347,3-5 years,Excel
+JOB0027,Data Analyst,"Washington, DC",On-site,57404,130324,Entry,Tableau
+JOB0028,Junior Data Analyst,"New York, NY",On-site,47849,131845,1-3 years,Python
+JOB0029,Junior Data Analyst,"Baltimore, MD",On-site,61606,96315,3-5 years,SQL
+JOB0030,BI Analyst,"Philadelphia, PA",Hybrid,64012,115326,3-5 years,SQL
+JOB0031,Reporting Analyst,"Washington, DC",Hybrid,75179,92551,3-5 years,Excel
+JOB0032,BI Analyst,"Washington, DC",Remote,75150,120517,Entry,Pandas
+JOB0033,Junior Data Analyst,"New York, NY",Hybrid,50610,105793,3-5 years,SQL
+JOB0034,BI Analyst,"Philadelphia, PA",Remote,56404,120679,Entry,SQL
+JOB0035,Data Analyst,"Washington, DC",Hybrid,65458,119256,1-3 years,Python
+JOB0036,Junior Data Analyst,"Washington, DC",Remote,58401,134640,3-5 years,SQL
+JOB0037,Business Analyst,"Philadelphia, PA",Hybrid,46021,109432,1-3 years,Python
+JOB0038,Data Analyst,"Baltimore, MD",On-site,78827,102076,3-5 years,Power BI
+JOB0039,BI Analyst,Remote,On-site,74250,111337,1-3 years,Excel
+JOB0040,BI Analyst,"Washington, DC",Hybrid,65802,93142,Entry,Excel
+JOB0041,Business Analyst,Remote,Remote,57699,90588,Entry,Tableau
+JOB0042,Junior Data Analyst,Remote,Remote,78709,110958,1-3 years,Power BI
+JOB0043,Data Analyst,"Washington, DC",Remote,46411,126270,3-5 years,Python
+JOB0044,Reporting Analyst,"Philadelphia, PA",On-site,62855,111662,1-3 years,Excel
+JOB0045,Business Analyst,"Philadelphia, PA",On-site,77038,124096,3-5 years,SQL
+JOB0046,Reporting Analyst,"Baltimore, MD",Hybrid,83119,93895,1-3 years,Tableau
+JOB0047,Reporting Analyst,"Washington, DC",Remote,55056,107469,Entry,SQL
+JOB0048,Data Analyst,Remote,Remote,71031,115655,Entry,Python
+JOB0049,Data Analyst,"Philadelphia, PA",On-site,52587,102383,1-3 years,Tableau
+JOB0050,Reporting Analyst,"Baltimore, MD",Remote,49635,85706,3-5 years,Excel
+JOB0051,Data Analyst,"Philadelphia, PA",Remote,59120,88672,3-5 years,Python
+JOB0052,BI Analyst,"New York, NY",Remote,80403,131383,Entry,Tableau
+JOB0053,Data Analyst,"Philadelphia, PA",Remote,72579,115256,1-3 years,SQL
+JOB0054,Reporting Analyst,"Baltimore, MD",Hybrid,64570,98228,3-5 years,Pandas
+JOB0055,BI Analyst,"New York, NY",On-site,56312,97940,1-3 years,Tableau
+JOB0056,Business Analyst,"Philadelphia, PA",Remote,50665,86978,Entry,Excel
+JOB0057,Data Analyst,"Philadelphia, PA",On-site,55830,132238,1-3 years,Power BI
+JOB0058,BI Analyst,"New York, NY",Remote,51107,90412,Entry,Power BI
+JOB0059,Data Analyst,"New York, NY",Remote,52483,122972,Entry,Power BI
+JOB0060,Business Analyst,Remote,Remote,72501,97012,1-3 years,Python
+JOB0061,BI Analyst,"New York, NY",On-site,50307,101781,Entry,SQL
+JOB0062,Reporting Analyst,"Philadelphia, PA",Hybrid,46894,98695,1-3 years,SQL
+JOB0063,Data Analyst,"Baltimore, MD",On-site,66693,126226,1-3 years,Tableau
+JOB0064,BI Analyst,"Baltimore, MD",Remote,56463,86640,1-3 years,Python
+JOB0065,Data Analyst,"Philadelphia, PA",Remote,63189,102614,1-3 years,Power BI
+JOB0066,Reporting Analyst,"Baltimore, MD",On-site,50591,98967,Entry,Tableau
+JOB0067,Reporting Analyst,"Washington, DC",Remote,53399,98647,3-5 years,Pandas
+JOB0068,Junior Data Analyst,"Philadelphia, PA",Remote,62643,94647,3-5 years,SQL
+JOB0069,Business Analyst,"Philadelphia, PA",Hybrid,72600,130622,3-5 years,Python
+JOB0070,Data Analyst,"New York, NY",Hybrid,61574,103931,3-5 years,Tableau
+JOB0071,BI Analyst,Remote,Remote,66668,105910,1-3 years,Python
+JOB0072,Junior Data Analyst,"Baltimore, MD",Hybrid,65875,104258,3-5 years,Python
+JOB0073,Junior Data Analyst,"New York, NY",On-site,55754,134010,1-3 years,Pandas
+JOB0074,Business Analyst,"Washington, DC",Hybrid,56185,101950,Entry,Pandas
+JOB0075,Reporting Analyst,"Baltimore, MD",Hybrid,62028,102084,3-5 years,Tableau
+JOB0076,Business Analyst,"Baltimore, MD",Remote,46281,101396,Entry,Pandas
+JOB0077,Business Analyst,"Baltimore, MD",Hybrid,72415,101348,3-5 years,Python
+JOB0078,Business Analyst,"Washington, DC",On-site,69575,89486,1-3 years,Python
+JOB0079,BI Analyst,"Baltimore, MD",Hybrid,57245,115213,3-5 years,SQL
+JOB0080,Junior Data Analyst,"Philadelphia, PA",On-site,59948,86260,1-3 years,Python
+JOB0081,BI Analyst,"Washington, DC",Remote,58148,96297,1-3 years,Pandas
+JOB0082,Reporting Analyst,"Philadelphia, PA",Remote,71053,95105,Entry,Python
+JOB0083,BI Analyst,Remote,Hybrid,75388,99574,3-5 years,Power BI
+JOB0084,BI Analyst,"Philadelphia, PA",Remote,49346,122832,Entry,Pandas
+JOB0085,Reporting Analyst,"New York, NY",Hybrid,61532,114974,1-3 years,Tableau
+JOB0086,Junior Data Analyst,Remote,On-site,45551,134540,1-3 years,SQL
+JOB0087,Reporting Analyst,"Baltimore, MD",Hybrid,63089,102559,1-3 years,Excel
+JOB0088,Reporting Analyst,"Philadelphia, PA",Hybrid,54931,131426,Entry,Power BI
+JOB0089,Junior Data Analyst,"Philadelphia, PA",On-site,58432,87245,1-3 years,Tableau
+JOB0090,Reporting Analyst,"Philadelphia, PA",Remote,63261,110210,1-3 years,Excel
+JOB0091,Junior Data Analyst,"Washington, DC",On-site,57948,124942,Entry,SQL
+JOB0092,Business Analyst,"Philadelphia, PA",Remote,60762,111591,Entry,Tableau
+JOB0093,Reporting Analyst,"Philadelphia, PA",On-site,75590,131665,3-5 years,Pandas
+JOB0094,Data Analyst,Remote,Hybrid,77412,100729,Entry,Excel
+JOB0095,Junior Data Analyst,"Philadelphia, PA",Remote,45234,86666,Entry,Python
+JOB0096,Reporting Analyst,"Washington, DC",On-site,60113,123696,1-3 years,Power BI
+JOB0097,Business Analyst,Remote,Remote,78875,88400,Entry,Pandas
+JOB0098,BI Analyst,"Washington, DC",Hybrid,66217,123237,1-3 years,Pandas
+JOB0099,Data Analyst,"Washington, DC",On-site,53211,121670,Entry,Excel
+JOB0100,Reporting Analyst,Remote,On-site,68740,127213,1-3 years,Python
+JOB0101,BI Analyst,"New York, NY",On-site,50797,108946,3-5 years,Power BI
+JOB0102,BI Analyst,"Baltimore, MD",Hybrid,45873,129775,1-3 years,Tableau
+JOB0103,Data Analyst,"Baltimore, MD",Hybrid,70297,93491,3-5 years,Pandas
+JOB0104,BI Analyst,"Washington, DC",Remote,65605,106717,3-5 years,Python
+JOB0105,Junior Data Analyst,"New York, NY",On-site,75260,91091,Entry,SQL
+JOB0106,Junior Data Analyst,"Philadelphia, PA",Hybrid,58793,123343,1-3 years,Excel
+JOB0107,Junior Data Analyst,"Philadelphia, PA",On-site,79171,120713,Entry,Python
+JOB0108,Reporting Analyst,"Baltimore, MD",Hybrid,61851,125319,1-3 years,Pandas
+JOB0109,Reporting Analyst,"New York, NY",On-site,74520,123217,Entry,Python
+JOB0110,Business Analyst,"New York, NY",Remote,49011,100422,3-5 years,Power BI
+JOB0111,Data Analyst,"Washington, DC",On-site,48886,88403,Entry,Pandas
+JOB0112,BI Analyst,"Washington, DC",Remote,76312,131462,1-3 years,Tableau
+JOB0113,Junior Data Analyst,Remote,Remote,78359,109640,Entry,Tableau
+JOB0114,Data Analyst,"Philadelphia, PA",Hybrid,82696,89717,3-5 years,SQL
+JOB0115,Business Analyst,"New York, NY",Hybrid,57984,131353,3-5 years,Tableau
+JOB0116,Business Analyst,"Washington, DC",On-site,45890,134713,3-5 years,Excel
+JOB0117,Reporting Analyst,"Washington, DC",Hybrid,84196,107274,1-3 years,Python
+JOB0118,BI Analyst,"Washington, DC",Remote,69054,123504,Entry,Excel
+JOB0119,Data Analyst,Remote,Remote,54884,86814,3-5 years,Excel
+JOB0120,Junior Data Analyst,"Philadelphia, PA",Hybrid,75553,89663,1-3 years,Power BI
+JOB0121,Business Analyst,"Philadelphia, PA",Hybrid,81155,98828,3-5 years,SQL
+JOB0122,Reporting Analyst,"New York, NY",Hybrid,56392,117811,3-5 years,Excel
+JOB0123,Reporting Analyst,"New York, NY",Remote,75786,91671,1-3 years,Excel
+JOB0124,Junior Data Analyst,"Washington, DC",Hybrid,76502,86708,3-5 years,SQL
+JOB0125,Reporting Analyst,"New York, NY",Hybrid,65067,118438,3-5 years,Tableau
+JOB0126,BI Analyst,"Washington, DC",On-site,70294,123509,1-3 years,SQL
+JOB0127,Business Analyst,"Philadelphia, PA",Hybrid,55780,121960,Entry,Tableau
+JOB0128,BI Analyst,"Philadelphia, PA",On-site,82166,124961,Entry,SQL
+JOB0129,Reporting Analyst,"New York, NY",Remote,84324,125142,1-3 years,Pandas
+JOB0130,Junior Data Analyst,"Philadelphia, PA",On-site,84240,115120,1-3 years,Excel
+JOB0131,Junior Data Analyst,Remote,Remote,74485,110970,Entry,Python
+JOB0132,Reporting Analyst,Remote,Remote,46693,127843,Entry,Python
+JOB0133,Junior Data Analyst,"Washington, DC",On-site,59658,102401,3-5 years,Tableau
+JOB0134,Junior Data Analyst,"Washington, DC",Hybrid,62797,89894,3-5 years,Pandas
+JOB0135,Junior Data Analyst,"Philadelphia, PA",Hybrid,83393,122598,Entry,SQL
+JOB0136,Reporting Analyst,"Washington, DC",Hybrid,66879,98796,1-3 years,Power BI
+JOB0137,Junior Data Analyst,"Washington, DC",On-site,66446,133942,Entry,Power BI
+JOB0138,Reporting Analyst,"New York, NY",Remote,50869,105708,3-5 years,Python
+JOB0139,BI Analyst,"Baltimore, MD",Remote,76748,127589,3-5 years,Excel
+JOB0140,BI Analyst,"Washington, DC",Remote,58451,87122,3-5 years,Tableau
+JOB0141,BI Analyst,"Washington, DC",On-site,48674,117961,1-3 years,Pandas
+JOB0142,Data Analyst,"Washington, DC",Remote,84505,107410,1-3 years,Pandas
+JOB0143,Business Analyst,"New York, NY",Hybrid,52602,108130,3-5 years,Python
+JOB0144,Junior Data Analyst,"New York, NY",Hybrid,45649,98260,1-3 years,SQL
+JOB0145,BI Analyst,"Washington, DC",Remote,48113,133559,1-3 years,Excel
+JOB0146,Reporting Analyst,"Washington, DC",Hybrid,63100,104636,3-5 years,Python
+JOB0147,Junior Data Analyst,"Washington, DC",Remote,49116,127523,1-3 years,Power BI
+JOB0148,Business Analyst,Remote,Remote,78706,106255,3-5 years,Python
+JOB0149,Reporting Analyst,"Washington, DC",Remote,65497,87413,1-3 years,Python
+JOB0150,Business Analyst,"Baltimore, MD",On-site,57956,128970,3-5 years,Python
+JOB0151,Business Analyst,Remote,Hybrid,45125,94255,Entry,SQL
+JOB0152,Data Analyst,Remote,On-site,64191,98517,Entry,Tableau
+JOB0153,Business Analyst,"Washington, DC",Hybrid,51052,128055,Entry,SQL
+JOB0154,Junior Data Analyst,Remote,Remote,84121,129687,1-3 years,Pandas
+JOB0155,BI Analyst,"Philadelphia, PA",Hybrid,56643,130837,3-5 years,SQL
+JOB0156,BI Analyst,"Washington, DC",On-site,63995,106298,Entry,Python
+JOB0157,Reporting Analyst,"Baltimore, MD",Hybrid,45744,122848,Entry,Excel
+JOB0158,Data Analyst,"Philadelphia, PA",Remote,50236,101390,3-5 years,Tableau
+JOB0159,BI Analyst,"Washington, DC",Remote,53299,122019,3-5 years,Python
+JOB0160,Junior Data Analyst,"Philadelphia, PA",On-site,47068,110125,1-3 years,Python
+JOB0161,Business Analyst,"Philadelphia, PA",Hybrid,74039,87597,1-3 years,Pandas
+JOB0162,BI Analyst,Remote,On-site,82816,105887,1-3 years,Power BI
+JOB0163,BI Analyst,"Baltimore, MD",Hybrid,84414,108386,Entry,Excel
+JOB0164,Data Analyst,"Washington, DC",Remote,55632,97868,Entry,Tableau
+JOB0165,Junior Data Analyst,"New York, NY",On-site,76549,103723,3-5 years,Pandas
+JOB0166,Reporting Analyst,Remote,On-site,65162,110133,1-3 years,Excel
+JOB0167,Business Analyst,Remote,On-site,46834,87485,3-5 years,Power BI
+JOB0168,Junior Data Analyst,"New York, NY",On-site,48628,92590,3-5 years,Python
+JOB0169,Business Analyst,"New York, NY",Remote,66911,123339,Entry,SQL
+JOB0170,BI Analyst,Remote,On-site,61946,102596,Entry,Power BI
+JOB0171,Junior Data Analyst,"Washington, DC",Remote,45335,115419,3-5 years,SQL
+JOB0172,Reporting Analyst,"Philadelphia, PA",On-site,82204,113289,Entry,Pandas
+JOB0173,Reporting Analyst,Remote,Remote,74213,112560,1-3 years,Pandas
+JOB0174,BI Analyst,"Baltimore, MD",Hybrid,65096,105670,3-5 years,SQL
+JOB0175,Junior Data Analyst,"Baltimore, MD",On-site,84479,109165,3-5 years,Excel
+JOB0176,Junior Data Analyst,"Philadelphia, PA",Remote,83845,126195,3-5 years,SQL
+JOB0177,Business Analyst,"Baltimore, MD",Remote,83958,133252,Entry,Power BI
+JOB0178,Business Analyst,"Washington, DC",On-site,55353,97836,Entry,Python
+JOB0179,Business Analyst,"Baltimore, MD",Remote,80235,118473,Entry,Excel
+JOB0180,Reporting Analyst,"Philadelphia, PA",Hybrid,65181,133488,Entry,Power BI
+JOB0181,Reporting Analyst,Remote,On-site,74041,85379,Entry,Power BI
+JOB0182,Junior Data Analyst,"Baltimore, MD",Hybrid,79381,124236,3-5 years,Power BI
+JOB0183,Reporting Analyst,"Baltimore, MD",Hybrid,51533,109841,Entry,SQL
+JOB0184,Junior Data Analyst,"New York, NY",Hybrid,62930,133379,3-5 years,Tableau
+JOB0185,Business Analyst,"New York, NY",Hybrid,50155,113913,1-3 years,Tableau
+JOB0186,Data Analyst,"Washington, DC",Hybrid,56179,126906,1-3 years,Tableau
+JOB0187,Junior Data Analyst,Remote,Hybrid,61540,93300,Entry,Excel
+JOB0188,BI Analyst,"Philadelphia, PA",Remote,79219,92105,Entry,Pandas
+JOB0189,Business Analyst,"Washington, DC",Hybrid,79506,131328,1-3 years,Excel
+JOB0190,Reporting Analyst,"New York, NY",On-site,60595,111323,Entry,Tableau
+JOB0191,Data Analyst,"Baltimore, MD",On-site,58167,112917,3-5 years,SQL
+JOB0192,Reporting Analyst,"New York, NY",Remote,66228,93498,Entry,SQL
+JOB0193,Junior Data Analyst,"New York, NY",On-site,81474,96336,Entry,Power BI
+JOB0194,Reporting Analyst,"Baltimore, MD",On-site,84061,125911,3-5 years,Power BI
+JOB0195,BI Analyst,"Philadelphia, PA",Remote,54070,100166,1-3 years,Tableau
+JOB0196,Business Analyst,"Baltimore, MD",On-site,52459,114208,Entry,SQL
+JOB0197,Data Analyst,"Baltimore, MD",Hybrid,73270,100826,3-5 years,Pandas
+JOB0198,Business Analyst,"Baltimore, MD",Hybrid,57056,98172,Entry,SQL
+JOB0199,Data Analyst,"Philadelphia, PA",On-site,52990,93301,3-5 years,Power BI
+JOB0200,Business Analyst,"Baltimore, MD",Hybrid,46242,131479,3-5 years,Pandas
+JOB0201,Data Analyst,"Philadelphia, PA",Hybrid,61128,132003,3-5 years,Power BI
+JOB0202,Reporting Analyst,"Washington, DC",Remote,60673,90759,3-5 years,Tableau
+JOB0203,Junior Data Analyst,"Philadelphia, PA",On-site,67522,102662,Entry,Pandas
+JOB0204,Junior Data Analyst,"New York, NY",On-site,53007,113193,3-5 years,Pandas
+JOB0205,Data Analyst,Remote,Remote,73574,104164,Entry,Excel
+JOB0206,BI Analyst,"New York, NY",On-site,72201,121052,1-3 years,Excel
+JOB0207,BI Analyst,Remote,Remote,63493,98011,Entry,SQL
+JOB0208,BI Analyst,"Washington, DC",Hybrid,52252,87942,1-3 years,Power BI
+JOB0209,Data Analyst,"Baltimore, MD",On-site,65278,101846,3-5 years,Pandas
+JOB0210,Junior Data Analyst,"Philadelphia, PA",Remote,71992,114892,1-3 years,Excel
+JOB0211,BI Analyst,"Philadelphia, PA",Hybrid,59908,94031,Entry,Excel
+JOB0212,Business Analyst,"New York, NY",Remote,55539,125795,Entry,Python
+JOB0213,Data Analyst,"Washington, DC",On-site,65260,85612,3-5 years,Excel
+JOB0214,Data Analyst,"New York, NY",Hybrid,59208,88376,1-3 years,SQL
+JOB0215,Junior Data Analyst,"Baltimore, MD",Hybrid,61020,110441,1-3 years,Pandas
+JOB0216,BI Analyst,"Baltimore, MD",On-site,58954,110612,1-3 years,Power BI
+JOB0217,Data Analyst,"Baltimore, MD",Hybrid,57138,99744,Entry,Python
+JOB0218,BI Analyst,"Washington, DC",On-site,73670,97927,1-3 years,Python
+JOB0219,Reporting Analyst,"Philadelphia, PA",Remote,63409,88490,1-3 years,Pandas
+JOB0220,BI Analyst,"New York, NY",Remote,63660,118146,3-5 years,Pandas
