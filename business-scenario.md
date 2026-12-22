@@ -22,6 +22,7 @@ Your assignment is to investigate five key business questions:
 4	Which industries offer the highest salaries?
 5	What patterns can we identify in the job market?
 These are our initial objectives. You may discover additional questions during your investigation.
+
 3. Project expectations
 Your final deliverables will include:
 - Cleaned and prepared dataset.
@@ -30,8 +31,9 @@ Your final deliverables will include:
 - Data visualizations.
 - Written business insights.
 - Final recommendations to management.
+
 4. Your first assignment: Data familiarization
-Task 01
+## Task 01
  Inspect the dataset
 
 Before writing analysis code, I want you to understand what you've been given.
@@ -42,3 +44,41 @@ Your first responsibilities:
 3. Identify how many CSV files are included.
 4. Determine what each file appears to contain.
 5. Don't modify or clean anything yet.
+
+## Task 2 — Programmatic Data Inspection
+Task 1 Complete
+Task 2 Active
+
+1. Management's objective
+We manually reviewed the CSV. Now I want you to use Python and Pandas to verify what we observed.
+
+Our goal is to understand the dataset's structure and identify issues that might not be obvious when looking through individual rows.
+
+2. Your assignments
+We'll break this into smaller steps.
+Step	Assignment
+2.1	Import the dataset into Pandas
+2.2	Inspect the dataset dimensions
+2.3	Review column names and data types
+2.4	Check for missing values
+2.5	Check for duplicate records
+2.6	Investigate inconsistent values
+
+3. First assignment: Load the dataset
+Your first job is to get the CSV into a Pandas DataFrame.
+
+The file is located here:
+data/job_market_data.csv
+
+
+I want you to write the code yourself.
+
+Manager's hint: Think back to your Pandas lessons. What function do we use to read a CSV file into a DataFrame?
+
+Don't worry about the other steps yet.
+
+4. What I expect from you
+Once you've loaded the dataset, tell me:
+- Did it load successfully?
+- What variable did you assign the DataFrame to?
+- Did you encounter any errors?

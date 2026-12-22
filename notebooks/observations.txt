@@ -1,0 +1,15 @@
+Data observation #1
+Needs investigation
+- Issue: Remote appears in the location column.
+- Expected: A city or geographical location.
+- Potential explanation: Work arrangement may have been recorded in the wrong column.
+- Action: Investigate before cleaning.
+
+Investigation expanded
+Issue #1: Inconsistent location values
+We have evidence that Remote appears in the location column, but the work arrangement isn't always Remote.
+Question for you, Analyst
+For JOB0025, what do you think the correct location should be?
+Should we:
+1. Mark it as N/A because no city is provided?
+2. Investigate whether another location was intended?
