@@ -19,5 +19,13 @@ dataset_summary = df.describe()
 #print(dataset_summary)
 
 #checking for missing values
-missing_values = df.isna()
-print(missing_values)
+missing_values = df.isna().sum()
+#print(missing_values)
+
+# to found any duplicate rows
+duplicate_df = df.duplicated()
+print(duplicate_df)
+
+# count duplicated rows
+count_duplicated_rows = df.duplicated().sum()
+print(count_duplicated_rows)

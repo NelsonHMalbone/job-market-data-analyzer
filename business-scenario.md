@@ -82,3 +82,14 @@ Once you've loaded the dataset, tell me:
 - Did it load successfully?
 - What variable did you assign the DataFrame to?
 - Did you encounter any errors?
+
+Next assignment: Duplicate investigation
+I want you to investigate whether we have duplicate records.
+
+Think about which Pandas method would help you:
+1. Identify duplicate rows.
+2. Count how many duplicates exist.
+Don't change or remove anything yet.
+
+Manager's question: What method would you use to check for duplicate records? thats a no. everything comes back false and count is 0
+
