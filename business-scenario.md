@@ -112,10 +112,21 @@ prints out this
 Next assignment — Investigate the affected records
 I want you to determine:
 
-How many records have Remote in the location column?
+How many records have Remote in the location column? 41 records
 
 Then we'll examine those records together.
 
 Don't modify anything yet.
 
 You're doing well. Notice how we're using each inspection step to develop better questions rather than jumping straight into cleaning.
+
+Next assignment: Investigate those 41 records
+I want you to look at the relationship between location and work_type.
+
+Specifically, determine how many of those 41 records have:
+- work_type = Remote
+- work_type = Hybrid
+- work_type = On-site
+Why?
+
+Before approving a cleaning strategy, management needs to know whether the misplaced location value is consistent or whether it affects different work arrangements.
