@@ -32,10 +32,17 @@ df = pd.read_csv("data/job_market_data.csv")
 
 #unique value for location needs to be investigate
 location_value = df["location"].unique()
-print(location_value)
+#print(location_value)
+
 #unique value for work_type consisent
-work_type_value = df["work_type"].unique()
-print(work_type_value)
+#work_type_value = df["work_type"].unique()
+#print(work_type_value)
 #unique value for experience consisent
-experience_value = df["experience"].unique()
-print(experience_value)
+
+#experience_value = df["experience"].unique()
+#print(experience_value)
+
+# founding all rows with the Remote 
+location_remote_count = df[df["location"].str.contains("Remote")]
+count_remote = len(location_remote_count)
+print(count_remote)

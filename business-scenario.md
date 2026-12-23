@@ -102,4 +102,20 @@ Your objective: Look for inconsistent spelling, unexpected values, or informatio
 
 Manager's question:
 
-Which Pandas method would you use to see all the unique values in a column?
+Which Pandas method would you use to see all the unique values in a column? would use the .unique
+prints out this 
+['New York, NY' 'Baltimore, MD' 'Remote' 'Washington, DC'
+ 'Philadelphia, PA'] location
+['Remote' 'On-site' 'Hybrid'] worktype 
+['1-3 years' 'Entry' '3-5 years'] experience
+
+Next assignment — Investigate the affected records
+I want you to determine:
+
+How many records have Remote in the location column?
+
+Then we'll examine those records together.
+
+Don't modify anything yet.
+
+You're doing well. Notice how we're using each inspection step to develop better questions rather than jumping straight into cleaning.
