@@ -93,3 +93,13 @@ Don't change or remove anything yet.
 
 Manager's question: What method would you use to check for duplicate records? thats a no. everything comes back false and count is 0
 
+Next assignment: Validate individual columns
+I want you to investigate the unique values in these columns:
+1. location
+2. work_type
+3. experience
+Your objective: Look for inconsistent spelling, unexpected values, or information appearing in the wrong column.
+
+Manager's question:
+
+Which Pandas method would you use to see all the unique values in a column?
